@@ -1,0 +1,9 @@
+#small-frontispiece{scroll-margin-top:7rem}
+.art-highlight{background:#eff7f4;padding:clamp(2rem,4vw,4rem) 0;border-bottom:1px solid #d4e6df}
+.art-highlight .wrap{display:grid;grid-template-columns:minmax(175px,260px) minmax(0,1fr);align-items:center;gap:clamp(2rem,6vw,6rem);max-width:1120px}
+.art-print,.art-print img{display:block;width:100%;height:auto}
+.art-print{box-shadow:0 8px 22px #082d3e26}
+.art-highlight h2{margin:.75rem 0;font-size:clamp(1.7rem,3vw,2.65rem);line-height:1.15;max-width:26ch}
+.art-highlight p{max-width:66ch;margin:.9rem 0}
+.event-when .art-print{max-width:255px;margin-top:1rem;cursor:zoom-in}
+@media(max-width:700px){.art-highlight .wrap{grid-template-columns:1fr;gap:1.6rem}.art-highlight .art-print{width:min(68%,230px);justify-self:center}.event-when .art-print{max-width:220px}}

@@ -1,0 +1,44 @@
+.home-opening{display:grid;grid-template-columns:minmax(0,1fr) clamp(332px,27vw,425px)}
+@media(min-width:1061px){
+.home-opening .hero{display:grid;align-items:center;min-width:0}
+.home-opening .hero h1{font-size:clamp(2rem,2.93vw,3.4rem);max-width:65%}
+.home-opening .hero .wrap>p{max-width:min(36em,62%);font-size:clamp(1rem,1.06vw,1.125rem)}
+.home-opening .scene{object-position:67% center}
+.home-opening .hero:before{background:linear-gradient(90deg,#001c28ed,#00212dcc 45%,#001c2899 59%,transparent 78%)}
+}
+.news-corner{display:flex;flex-direction:column;justify-content:center;gap:1.35rem;background:#f5f9f7;color:#10384a;padding:clamp(22px,2.15vw,38px)}
+.corner-title,.story-label,.corner-controls:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.corner-title h2{font-size:clamp(1.65rem,2.15vw,2.1rem);margin:0}
+.corner-title a,.story-copy>span{font:600 .9rem/1.4 Arial,sans-serif;color:#056948}
+.corner-stories{display:grid;perspective:1200px}
+.corner-story{display:grid;grid-template-rows:auto 1fr;gap:1.35rem;color:inherit;scroll-margin-top:7rem}
+.corner-stories.ready .corner-story{grid-area:1/1;backface-visibility:hidden}
+.corner-story[aria-hidden=true]{visibility:hidden}
+.corner-story:hover,.corner-story:focus-visible{text-decoration:none;color:#056948}
+.corner-story:hover .story-copy>span{text-decoration:underline}
+.story-photo{position:relative;isolation:isolate;overflow:hidden;border-radius:6px;height:clamp(235px,20vw,320px);background:#082e38}
+.story-photo:before{content:"";position:absolute;inset:-15%;background:center/cover url(https://green-energy-lab-hubu.dr-iftikhar-ahmed.chatgpt.site/small-frontispiece-2025.webp);filter:blur(18px);opacity:.55;z-index:-1}
+.forum-story .story-photo:before{background-image:url(https://green-energy-lab-hubu.dr-iftikhar-ahmed.chatgpt.site/event-media/32.webp)}
+.story-photo img{display:block;width:100%;height:100%;object-fit:contain}
+.story-copy{display:flex;flex-direction:column}
+.story-label{font:700 .74rem/1.4 Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#006647}
+.story-label time{font-weight:500;font-size:.85rem;color:#46605e;letter-spacing:0;text-transform:none}
+.story-copy h3{font:normal clamp(1.38rem,1.8vw,1.8rem)/1.18 Georgia,serif;letter-spacing:-.02em;margin:.68rem 0 1rem;text-wrap:pretty}
+.story-copy>span{margin-top:auto}
+.corner-controls{border-top:1px solid #c7d9d2;padding-top:1rem;color:#516966;font:500 .8rem Arial,sans-serif;font-variant-numeric:tabular-nums}
+.corner-number{color:#005d44;font-weight:bold}
+.corner-track{flex:1;background:#c9dbd5;height:3px}
+.corner-track:after{content:"";display:block;width:var(--position,0%);height:100%;background:#007755}
+.corner-controls button{display:grid;place-items:center;border:1px solid #b5cdc3;border-radius:50%;color:#075f46;width:39px;height:39px}
+.corner-controls button:first-of-type{margin-left:clamp(6px,1vw,20px)}
+.corner-controls button:hover,.corner-controls button:focus-visible{background:#075f46;color:white}
+.corner-controls svg{fill:none;stroke:currentColor;stroke-width:2;width:18px;height:18px}
+@media(max-width:1060px){.home-opening{display:block}.news-corner{padding:2rem 5%}.corner-story{grid-template-columns:38% 1fr;grid-template-rows:auto;align-items:center}.story-photo{height:220px}.corner-track{max-width:160px}.corner-controls button:first-of-type{margin-left:auto}}
+@media(max-width:620px){.corner-story{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:stretch}.story-photo{height:clamp(210px,64vw,285px)}}
+
+.archive-slide .story-photo{display:grid;place-items:center}
+.archive-slide .story-photo:before{background-image:var(--photo,linear-gradient(145deg,#092b46,#017856))}
+.archive-slide .story-photo img{min-height:0;position:absolute;inset:0}
+.corner-type{font:normal 2rem/1.3 Georgia,serif;text-align:center;color:white}
+.archive-slide .story-label time{text-align:right}
+.corner-stories:not(.ready) .archive-slide{display:none}

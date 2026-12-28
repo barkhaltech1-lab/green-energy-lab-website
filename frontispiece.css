@@ -1,0 +1,6 @@
+.small-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:1rem;overflow-wrap:anywhere}
+.small-art{display:block;cursor:zoom-in;box-shadow:0 6px 20px #10384a24}
+.small-art img{display:block;width:100%;height:auto}
+.small-feature .small-logo{display:block;width:108px;height:62px;object-fit:cover;object-position:left;margin-bottom:1rem}
+.small-feature .row{gap:.75rem 1.4rem;margin-top:1rem}
+@media(max-width:760px){.small-feature{grid-template-columns:minmax(0,1fr)}.small-art{width:min(100%,340px);justify-self:center}}
